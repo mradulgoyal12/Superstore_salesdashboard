@@ -1,8 +1,7 @@
 # Task 2-Superstore Sales Dashboard
-"D:\Superstore dashboard.pdf"
 
 ## About the project
-I used sales data from a store in the US
+I used sales data from a Kaggle.com
 
 ## Dataset
 - File: `Sample - Superstore.csv`
